@@ -1,4 +1,4 @@
-# FreeProxy 
+# FreeProxy scraper
 
 FreeProxy is a Python tool designed to discover, extract, and verify free proxies at scale from GitHub repositories. It is capable of collecting up to +100,000 proxies and verifying them at extreme speeds.
 
