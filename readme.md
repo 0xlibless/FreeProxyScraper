@@ -36,20 +36,9 @@ python main.py
 1.  **Discovery Phase**: The script searches for GitHub repositories created or updated in the last 24 hours and downloads every `.txt` file containing potential proxies. It stops once the `PROXIES_LIMIT` is reached.
 2.  **Verification Phase**: It loads the collected list and performs mass-testing using 100 parallel threads. Validated proxies are saved to `proxies.txt`.
 
-## ⚙️ Configuration
+## Configuration
 
 You can adjust the following parameters inside `main.py`:
 
 - `PROXIES_LIMIT`: Maximum number of proxies to collect before starting the test phase (default: 100,000).
 - `max_workers`: Within the `ThreadPoolExecutor` block, you can adjust the number of parallel threads (default: 100).
-
-## 📂 Project Structure
-
-- `main.py`: The main orchestrator for discovery and testing logic.
-- `proxies.py`: The `ProxyManager` class that handles loading, random rotation, and validation.
-- `proxiesWithoutCheck.txt`: Raw database of found proxies (git-ignored).
-- `proxies.txt`: Final list of verified, working proxies (git-ignored).
-
-## ⚠️ Disclaimer
-
-This project was developed for educational purposes. Any usage of proxies or interaction with external APIs must comply with the terms of service of the respective providers.
