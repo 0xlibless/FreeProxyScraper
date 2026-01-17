@@ -1,0 +1,12 @@
+# Proxy lists
+proxiesWithoutCheck.txt
+proxies.txt
+
+# Python environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
